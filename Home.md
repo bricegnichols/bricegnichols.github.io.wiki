@@ -2,6 +2,7 @@ Notes
 
 # Accessing emmebanks interactively with Emme Python
 
+` import inro.emme.database.emmebank as _emmebank
 
 ` eb =_emmebank.Emmebank(r"E:\soundcast_root\src\2050\Banks\7to8\emmebank")`
 
